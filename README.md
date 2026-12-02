@@ -1,4 +1,5 @@
 <h1 align="center">Planara for Autodesk Fusion</h1>
+<p align="center"><img src="assets/planara-icon.png" alt="Planara — Hand unfolding a surface" width="160"></p>
 <p align="center"><strong>Goddess of flat worlds. Unfold the shape.</strong><br>Turn selected 3D faces into flat layouts, right inside Fusion.</p>
 
 <p align="center"><a href="README.ru.md">Русский</a> · <a href="https://github.com/4FusionLab/Planara/issues">Feedback</a></p>

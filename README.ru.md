@@ -1,4 +1,5 @@
 <h1 align="center">Planara для Autodesk Fusion</h1>
+<p align="center"><img src="assets/planara-icon.png" alt="Planara — Рука разворачивает поверхность" width="160"></p>
 <p align="center"><strong>Богиня плоских миров. Раскрой форму.</strong><br>Превращение выбранных граней 3D-моделей в плоские развёртки прямо в Fusion.</p>
 
 <p align="center"><a href="README.md">English</a> · <a href="https://github.com/4FusionLab/Planara/issues">Обратная связь</a></p>
